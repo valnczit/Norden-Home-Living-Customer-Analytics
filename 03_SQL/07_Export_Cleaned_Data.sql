@@ -1,0 +1,4 @@
+-- EXPORT CLEANED DATA
+
+SELECT * 
+FROM dbo.RetailCleaned;

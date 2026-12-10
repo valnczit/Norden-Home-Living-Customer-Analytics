@@ -1,0 +1,3 @@
+-- CREATE DATABASE
+
+CREATE DATABASE Norden_Home_Living;
